@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f5f7;
+  color: #222;
+}
+
+/* Navbar */
+
+.navbar {
+  background-color: #1e3a5f;
+  color: white;
+  padding: 16px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.navbar p {
+  margin: 0;
+}
+
+/* Main */
+
+.container {
+  max-width: 800px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.form-card,
+.submitted {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  color: #1e3a5f;
+  margin-top: 0;
+}
+
+h2 {
+  color: #1e3a5f;
+  margin-top: 30px;
+}
+
+.intro {
+  color: #666;
+}
+
+/* Form */
+
+form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.options label {
+  font-weight: normal;
+  margin: 10px 0;
+}
+
+.options input {
+  margin-right: 8px;
+}
+
+.error {
+  color: #d62828;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+button {
+  margin-top: 30px;
+  background-color: #1e3a5f;
+  color: white;
+  border: none;
+  padding: 11px 25px;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #162d49;
+}
+
+/* Submitted information */
+
+.submitted {
+  margin-top: 25px;
+}
+
+.submitted h2 {
+  margin-top: 0;
+}
+
+.submitted p {
+  margin: 10px 0;
+}
