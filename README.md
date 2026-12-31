@@ -1,29 +1,43 @@
 # Student Registration Form
 
-This is a simple React form made as an assignment.
+A registration form built with React as a course assignment. It collects a student's details, checks them, and shows a summary once everything is valid.
 
-The form collects personal information, gender, course and skills from the user.
+![The registration form filled in](docs/form.png)
 
 ## Features
 
-- Personal information form
-- Gender selection using radio buttons
-- Course selection using a dropdown
-- Skills selection using checkboxes
-- Form validation
-- Error messages for invalid or missing fields
-- Displays submitted information after successful submission
+- Text, email, phone and date fields, plus radio buttons, a dropdown and checkboxes
+- An error message under each field that is missing or invalid, cleared as soon as the user edits it
+- Checks for email format, a phone number of 7 to 15 digits, and a date of birth that isn't in the future
+- A summary of the submitted details below the form
 
-## Technologies Used
+The form runs entirely in the browser. Nothing is saved or sent to a server.
 
-- React
-- JavaScript
-- CSS
-- Vite
+## Built with
 
-## How to Run
+React 19, Vite and plain CSS.
 
-First install the required packages:
+## Getting started
+
+You need a recent version of [Node.js](https://nodejs.org).
 
 ```bash
+git clone https://github.com/AryanThapa7/react.git
+cd react
 npm install
+npm run dev
+```
+
+Vite prints a local address to open in your browser.
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Starts the development server |
+| `npm run build` | Builds for production into `dist` |
+| `npm run preview` | Serves the production build locally |
+| `npm run lint` | Checks the code with ESLint |
+
+## Where things are
+
+- `src/App.jsx` holds the form, its state and the validation rules
+- `src/index.css` holds the styles
